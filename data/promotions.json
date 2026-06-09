@@ -1,0 +1,33 @@
+[
+  {
+    "code": "PROMO10",
+    "type_reduction": "pourcentage",
+    "valeur": 10,
+    "date_debut": "01/01/2025",
+    "date_fin": "31/12/2026",
+    "categories_cibles": [
+      "Électronique"
+    ],
+    "classe": "PromotionPourcentage"
+  },
+  {
+    "code": "REDUC20",
+    "type_reduction": "montant_fixe",
+    "valeur": 20,
+    "date_debut": "01/01/2025",
+    "date_fin": "31/12/2026",
+    "categories_cibles": [],
+    "classe": "PromotionMontantFixe"
+  },
+  {
+    "code": "DEUXPOUR1",
+    "type_reduction": "2pour1",
+    "valeur": 50.0,
+    "date_debut": "01/01/2025",
+    "date_fin": "31/12/2026",
+    "categories_cibles": [
+      "Vêtements"
+    ],
+    "classe": "Promotion2pour1"
+  }
+]

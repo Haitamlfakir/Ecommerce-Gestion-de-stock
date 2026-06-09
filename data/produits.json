@@ -1,0 +1,110 @@
+[
+  {
+    "id": "P001",
+    "nom": "Smartphone XPro",
+    "description": "Smartphone 6.5\" 128Go",
+    "prix": 699.99,
+    "categorie": "Électronique",
+    "stock": 25,
+    "seuil_stock": 5,
+    "ventes_total": 42,
+    "tags": [
+      "tech",
+      "mobile"
+    ]
+  },
+  {
+    "id": "P002",
+    "nom": "Casque Bluetooth",
+    "description": "Casque sans fil ANC",
+    "prix": 149.99,
+    "categorie": "Électronique",
+    "stock": 3,
+    "seuil_stock": 10,
+    "ventes_total": 78,
+    "tags": [
+      "audio"
+    ]
+  },
+  {
+    "id": "P003",
+    "nom": "T-shirt Coton Bio",
+    "description": "T-shirt unisexe 100% coton",
+    "prix": 29.99,
+    "categorie": "Vêtements",
+    "stock": 50,
+    "seuil_stock": 15,
+    "ventes_total": 120,
+    "tags": [
+      "mode",
+      "bio"
+    ]
+  },
+  {
+    "id": "P004",
+    "nom": "Jean Slim Fit",
+    "description": "Jean stretch confortable",
+    "prix": 59.99,
+    "categorie": "Vêtements",
+    "stock": 0,
+    "seuil_stock": 8,
+    "ventes_total": 95,
+    "tags": [
+      "mode"
+    ]
+  },
+  {
+    "id": "P005",
+    "nom": "Café Arabica 1kg",
+    "description": "Café en grains premium",
+    "prix": 18.5,
+    "categorie": "Alimentation",
+    "stock": 30,
+    "seuil_stock": 10,
+    "ventes_total": 200,
+    "tags": [
+      "bio",
+      "café"
+    ]
+  },
+  {
+    "id": "P006",
+    "nom": "Lampe LED Design",
+    "description": "Lampe de bureau LED dimmable",
+    "prix": 45.0,
+    "categorie": "Maison",
+    "stock": 12,
+    "seuil_stock": 5,
+    "ventes_total": 35,
+    "tags": [
+      "déco"
+    ]
+  },
+  {
+    "id": "P007",
+    "nom": "Raquette Tennis Pro",
+    "description": "Raquette graphite légère",
+    "prix": 189.0,
+    "categorie": "Sport",
+    "stock": 8,
+    "seuil_stock": 3,
+    "ventes_total": 22,
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "P008",
+    "nom": "Montre Connectée",
+    "description": "Montre fitness GPS",
+    "prix": 249.99,
+    "categorie": "Électronique",
+    "stock": 15,
+    "seuil_stock": 5,
+    "ventes_total": 56,
+    "tags": [
+      "tech",
+      "sport"
+    ]
+  }
+]

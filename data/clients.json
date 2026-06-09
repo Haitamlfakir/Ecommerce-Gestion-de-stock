@@ -1,0 +1,29 @@
+[
+  {
+    "id": "C001",
+    "nom": "Dupont",
+    "prenom": "Marie",
+    "email": "marie.dupont@email.com",
+    "telephone": "0612345678",
+    "points_fidelite": 85,
+    "historique_numeros": []
+  },
+  {
+    "id": "C002",
+    "nom": "Martin",
+    "prenom": "Pierre",
+    "email": "pierre.martin@email.com",
+    "telephone": "0698765432",
+    "points_fidelite": 220,
+    "historique_numeros": []
+  },
+  {
+    "id": "C003",
+    "nom": "Bernard",
+    "prenom": "Sophie",
+    "email": "sophie.bernard@email.com",
+    "telephone": "0655443322",
+    "points_fidelite": 510,
+    "historique_numeros": []
+  }
+]
